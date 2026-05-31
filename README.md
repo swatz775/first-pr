@@ -4,7 +4,7 @@ A practice repository for shipping my first pull request with Claude Code.
 
 ## About
 
-This repo exsts to learn the pull request workflow:
+This repo exists to learn the pull request workflow:
 
 1. Create a branch
 2. Make a change
